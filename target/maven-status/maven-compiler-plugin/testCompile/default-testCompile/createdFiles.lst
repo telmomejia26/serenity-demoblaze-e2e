@@ -1,0 +1,15 @@
+com\demoblaze\userinterfaces\CartPage.class
+com\demoblaze\models\PurchaseData.class
+com\demoblaze\runners\DemoblazeApiRunner.class
+com\demoblaze\runners\CompraDemoblazeRunner.class
+com\demoblaze\userinterfaces\HomePage.class
+com\demoblaze\questions\CartContainsProduct.class
+com\demoblaze\tasks\AddProductToCart.class
+com\demoblaze\userinterfaces\ProductDetailPage.class
+com\demoblaze\tasks\OpenDemoblazeHomePage.class
+com\demoblaze\userinterfaces\PurchaseModal.class
+com\demoblaze\stepdefinitions\CompraDemoblazeStepDefinitions.class
+com\demoblaze\tasks\ViewCart.class
+com\demoblaze\interactions\AcceptBrowserAlert.class
+com\demoblaze\tasks\CompletePurchase.class
+com\demoblaze\questions\PurchaseWasSuccessful.class

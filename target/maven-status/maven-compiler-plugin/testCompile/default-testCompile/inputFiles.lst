@@ -1,0 +1,15 @@
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\userinterfaces\PurchaseModal.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\models\PurchaseData.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\tasks\AddProductToCart.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\tasks\CompletePurchase.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\userinterfaces\ProductDetailPage.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\userinterfaces\CartPage.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\runners\CompraDemoblazeRunner.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\stepdefinitions\CompraDemoblazeStepDefinitions.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\runners\DemoblazeApiRunner.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\questions\CartContainsProduct.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\tasks\ViewCart.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\userinterfaces\HomePage.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\interactions\AcceptBrowserAlert.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\questions\PurchaseWasSuccessful.java
+C:\serenity-demoblaze-e2e\serenity-demoblaze-e2e\src\test\java\com\demoblaze\tasks\OpenDemoblazeHomePage.java
