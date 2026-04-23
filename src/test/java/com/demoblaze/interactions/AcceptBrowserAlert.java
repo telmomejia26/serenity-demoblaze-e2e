@@ -18,12 +18,13 @@ public class AcceptBrowserAlert implements Interaction {
     public <T extends Actor> void performAs(T actor) {
         WebDriver driver = BrowseTheWeb.as(actor).getDriver();
 
-        long end = System.currentTimeMillis() + 15000;
+        long endTime = System.currentTimeMillis() + 15000;
 
-        while (System.currentTimeMillis() < end) {
+        while (System.currentTimeMillis() < endTime) {
             try {
                 Alert alert = driver.switchTo().alert();
-                System.out.println("ALERTA DETECTADA: " + alert.getText());
+                String text = alert.getText();
+                System.out.println("Alerta encontrada: " + text);
                 alert.accept();
                 return;
             } catch (NoAlertPresentException e) {

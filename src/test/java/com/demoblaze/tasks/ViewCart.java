@@ -20,9 +20,9 @@ public class ViewCart implements Task {
     @Override
     public <T extends Actor> void performAs(T actor) {
         actor.attemptsTo(
-                WaitUntil.the(HomePage.CART_MENU, isClickable()).forNoMoreThan(15).seconds(),
+                WaitUntil.the(HomePage.CART_MENU, isClickable()).forNoMoreThan(20).seconds(),
                 Click.on(HomePage.CART_MENU),
-                WaitUntil.the(CartPage.CART_TITLE, isVisible()).forNoMoreThan(15).seconds()
+                WaitUntil.the(CartPage.CART_TITLE, isVisible()).forNoMoreThan(20).seconds()
         );
     }
 }

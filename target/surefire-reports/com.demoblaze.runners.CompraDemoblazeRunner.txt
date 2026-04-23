@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
 Test set: com.demoblaze.runners.CompraDemoblazeRunner
 -------------------------------------------------------------------------------
-Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 33.80 s -- in com.demoblaze.runners.CompraDemoblazeRunner
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.56 s -- in com.demoblaze.runners.CompraDemoblazeRunner
