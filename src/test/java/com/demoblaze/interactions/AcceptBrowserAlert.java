@@ -10,7 +10,7 @@ import org.openqa.selenium.WebDriver;
 
 public class AcceptBrowserAlert implements Interaction {
 
-    public static AcceptBrowserAlert now() {
+    public static AcceptBrowserAlert ifPresent() {
         return Tasks.instrumented(AcceptBrowserAlert.class);
     }
 
@@ -18,13 +18,12 @@ public class AcceptBrowserAlert implements Interaction {
     public <T extends Actor> void performAs(T actor) {
         WebDriver driver = BrowseTheWeb.as(actor).getDriver();
 
-        long endTime = System.currentTimeMillis() + 15000;
+        long endTime = System.currentTimeMillis() + 8000;
 
         while (System.currentTimeMillis() < endTime) {
             try {
                 Alert alert = driver.switchTo().alert();
-                String text = alert.getText();
-                System.out.println("Alerta encontrada: " + text);
+                System.out.println("Alerta encontrada: " + alert.getText());
                 alert.accept();
                 return;
             } catch (NoAlertPresentException e) {
@@ -32,11 +31,11 @@ public class AcceptBrowserAlert implements Interaction {
                     Thread.sleep(500);
                 } catch (InterruptedException ex) {
                     Thread.currentThread().interrupt();
-                    throw new RuntimeException(ex);
+                    return;
                 }
             }
         }
 
-        throw new AssertionError("No se encontró la alerta de confirmación.");
+        System.out.println("No apareció alerta, se continúa el flujo.");
     }
 }

@@ -8,5 +8,5 @@ public class ProductDetailPage {
             .locatedBy("//h2[@class='name']");
 
     public static final Target ADD_TO_CART_BUTTON = Target.the("Add to cart button")
-            .locatedBy("//a[normalize-space()='Add to cart']");
+            .locatedBy("//a[contains(text(),'Add to cart')]");
 }
